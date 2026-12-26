@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="sw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Karibu tujifunze fedha</title>
+<meta name="description" content="Jibu maswali matano ya ndiyo au hapana, ujue uanzie wapi kwenye akiba na uwekezaji.">
+<meta property="og:title" content="Unaweza ukaanza uwekezaji leo">
+<meta property="og:description" content="Jibu maswali matano ya ndiyo au hapana, ujue uanzie wapi kwenye akiba na uwekezaji.">
+<meta property="og:site_name" content="Dativa Financial Talks">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--nv:light-dark(#0E204A,#081230);--bg:light-dark(#fff,#13224c);--ink:light-dark(#0E204A,#f3f5fb);--mute:light-dark(#4a5878,#bcc6df);--soft:light-dark(#E9EDF6,#22356b);--rd:#CE202E}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--nv);color:#fff;font:17px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Lora,Georgia,serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}button,input{font:inherit}
+button,a.go{min-height:52px;border-radius:12px;cursor:pointer}
+:focus-visible{outline:3px solid var(--rd);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+main{max-width:1120px;margin:auto;padding:20px 16px 36px;display:grid;gap:22px}
+.b{font-weight:700;font-size:18px;border-bottom:3px solid var(--rd);padding-bottom:4px;justify-self:start;margin-bottom:18px;display:inline-block}
+h1{font-size:clamp(32px,5vw,50px)}
+.i{color:#d5dcee;margin-top:12px;max-width:38ch;font-size:18px}
+@media(min-width:900px){main{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;padding-top:56px;align-items:start}header{position:sticky;top:56px}}
+</style>
+<main><header>
+<div class="b" id="brand">Dativa Financial Talks</div>
+<h1>Unaweza ukaanza uwekezaji leo</h1>
+<p class="i">Jibu maswali matano ya NDIYO au HAPANA. Utajua uanzie wapi, kisha tuendelee na mazungumzo WhatsApp.</p>
+</header>
+<style>
+.c{background:var(--bg);color:var(--ink);border-radius:20px;padding:18px 16px 20px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--mute);font-size:15px;min-height:44px}
+.top button{min-height:44px;background:none;border:0;color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:0 6px}
+.bar{height:6px;border-radius:3px;background:var(--soft);margin:4px 0 18px;overflow:hidden}.bar i{display:block;height:100%;background:var(--rd);transition:width .3s}
+#log{display:grid;gap:10px}
+.m{max-width:88%;padding:11px 15px;border-radius:16px 16px 16px 4px;background:var(--soft);justify-self:start}
+.y{justify-self:end;background:var(--rd);color:#fff;font-weight:700;border-radius:16px 16px 4px 16px}
+.q{font-size:21px;line-height:1.35;font-weight:700;background:none;padding:12px 0 4px;max-width:100%}
+.yn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.yn button{font-size:19px;font-weight:700;border:2px solid var(--ink);background:var(--bg);color:var(--ink)}
+.yn button:first-child{background:var(--ink);color:var(--bg)}
+.yn button:hover{border-color:var(--rd)}
+h2{font-size:29px;margin:14px 0 8px}
+ol{margin:14px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px}
+ol li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px}
+ol li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--rd);color:#fff;font-weight:700;display:grid;place-items:center}
+label{display:block;font-weight:600;margin:22px 0 6px}
+input{width:100%;height:50px;border:2px solid var(--mute);border-radius:12px;background:var(--bg);color:var(--ink);padding:0 14px}
+a.go{display:grid;place-items:center;text-align:center;background:var(--rd);color:#fff;font-weight:700;font-size:20px;text-decoration:none;margin-top:14px;padding:12px 16px}
+.n{color:var(--mute);font-size:15px;margin-top:10px}
+footer{max-width:1120px;margin:auto;padding:0 16px 32px;color:#c3cce3;font-size:15px}footer p{max-width:70ch}
+</style>
+<section class="c" aria-label="Maswali">
+<div class="top"><span id="pos"></span><button id="back" hidden>Rudi nyuma</button></div>
+<div class="bar"><i id="pb"></i></div>
+<div id="log" aria-live="polite"></div><div id="act"></div>
+</section></main>
+<footer><p>Haya ni mafunzo ya elimu ya fedha. Sio ahadi ya faida wala ushauri binafsi wa uwekezaji. Majibu yako hayahifadhiwi hapa; yanafika kwa Dativa pale tu unapotuma ujumbe. KARIBU SANA!</p></footer>
+<script>
+/* BADILISHA HAPA: namba ya WhatsApp bila + wala 0 ya mwanzo, mfano 2557XXXXXXXX */
+const NAMBA='';
+const JINA='Dativa';
+{
+const Q={
+kipato:{q:'Je, unategemea chanzo kimoja tu cha kipato, kama mshahara au biashara moja?',t:'Nategemea chanzo kimoja cha kipato',
+ y:'Uko sawa na watu wengi. Huhitaji kuacha kazi yako. Kipato hicho hicho kinaweza kuanza kukujengea kesho yako.',
+ n:'Vizuri sana. Sasa kazi ni kuhakikisha kila chanzo kinaacha kitu mkononi mwako.'},
+akiba:{q:'Je, unaweka akiba kila mwezi, hata kama ni kidogo?',t:'Naweka akiba kila mwezi',
+ y:'Hongera! Tabia hiyo ni ngumu kuliko kiasi chenyewe, na wewe tayari unayo.',
+ n:'Asante kwa ukweli wako. Hapa ndipo wengi wanaanzia, na kiasi kidogo kinatosha kuanza.'},
+dharura:{q:'Je, akiba yako inaweza kulipia miezi mitatu ya matumizi yako bila kukopa?',t:'Nina akiba ya dharura ya miezi mitatu',
+ y:'Safi. Una msingi. Sasa unaweza kujifunza uwekezaji bila hofu ya dharura.',
+ n:'Basi tuimarishe msingi kwanza, ili dharura isikulazimishe kukopa.'},
+jaribu:{q:'Je, umewahi kuanza kuweka akiba, kisha ukashindwa kuendelea?',t:'Nilijaribu kuweka akiba nikashindwa kuendelea',
+ y:'Hukushindwa wewe. Mara nyingi kinachokosekana ni mpango. Tutautengeneza pamoja.',
+ n:'Basi unaanza upya kabisa. Hiyo ni nafasi nzuri ya kujenga tabia sahihi tangu mwanzo.'},
+wekeza:{q:'Je, umewahi kuwekeza kwenye hisa, mifuko ya uwekezaji au bonds?',t:'Nimewahi kuwekeza',
+ y:'Vizuri. Tutaangalia kama unaelewa ulichonacho, na kama kinaendana na lengo lako.',
+ n:'Hakuna shida. Tutaanza na maana ya kila kimoja, kwa lugha rahisi.'},
+tayari:{q:'Swali la mwisho: uko tayari kutenga saa moja kwa wiki kujifunza?',t:'Niko tayari kutenga saa moja kwa wiki',
+ y:'Safi! Tuanze.',
+ n:'Ni sawa kabisa. Chukua hatua hizi mwenyewe, na mlango uko wazi ukiwa tayari.'}};
+const R={
+A:{k:'ANZA NA AKIBA',h:'Anza na akiba',p:'Kabla ya kuwekeza, tujenge tabia ya kujilipa kwanza.',
+ s:['Andika kila unachotumia kwa siku saba.','Chagua kiasi kidogo unachoweza kukiweka kila mwezi bila kuumia.','Kihamishe siku ile ile unayopata kipato, kabla ya matumizi mengine.'],b:'Weka Akiba Kimkakati'},
+B:{k:'AKIBA YA DHARURA',h:'Kamilisha akiba ya dharura',p:'Tabia unayo tayari. Sasa tuipe akiba yako lengo.',
+ s:['Jumlisha matumizi yako ya lazima ya mwezi mmoja.','Zidisha mara tatu. Hilo ndilo lengo lako la kwanza.','Iweke mahali salama na rahisi kuitoa, mbali na pesa ya matumizi.'],b:'Weka Akiba Kimkakati'},
+C:{k:'ANZA KUWEKEZA',h:'Uko tayari kujifunza uwekezaji',p:'Msingi wako upo. Hatua inayofuata ni kuelewa kabla ya kuweka pesa.',
+ s:['Andika lengo la pesa hiyo na mwaka utakaoihitaji.','Jifunze tofauti ya hisa, mifuko ya uwekezaji na bonds, pamoja na hatari zake.','Anza na kiasi ambacho hutakihitaji karibuni.'],b:'Wekeza Kimkakati'},
+D:{k:'KUZA UWEKEZAJI',h:'Kuza ulichoanza',p:'Umeshaanza. Sasa tuhakikishe uwekezaji wako una mpango.',
+ s:['Orodhesha kila ulichowekeza na sababu ya kukichagua.','Angalia kama pesa yako yote iko sehemu moja.','Panga siku moja kila baada ya miezi mitatu ya kukagua maendeleo.'],b:'Wekeza Kimkakati'}};
+const $=i=>document.getElementById(i),W=b=>b?'NDIYO':'HAPANA';
+let a=[],jina='';
+const path=()=>{const p=['kipato','akiba'];if(a.length>1)p.push(a[1]?'dharura':'jaribu');p.push('wekeza','tayari');return p};
+const kundi=()=>!a[1]?'A':!a[2]?'B':!a[3]?'C':'D';
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const src=()=>({'#instagram':'Instagram','#tiktok':'TikTok'})[location.hash.toLowerCase()];
+function link(){const r=R[kundi()],s=src();
+ const t=[`Habari ${JINA}${jina.trim()?', naitwa '+jina.trim():''}. ${a[4]?'Nataka kuanza kujifunza.':'Naomba somo la kwanza, nitaanza nikiwa tayari.'}`,'',`Kundi langu: ${r.k}`,...path().map((k,i)=>`- ${Q[k].t}: ${W(a[i])}`)];
+ if(s)t.push('',`Nimetoka: ${s}`);
+ return `https://wa.me/${NAMBA}?text=${encodeURIComponent(t.join('\n'))}`}
+function draw(move){const p=path(),n=a.length,L=$('log'),A=$('act');L.replaceChildren();A.replaceChildren();
+ $('pos').textContent=n<5?`Swali la ${n+1} kati ya 5`:'Umemaliza';$('back').hidden=!n;$('pb').style.width=n*20+'%';
+ a.forEach((v,i)=>L.append(el('p','m',Q[p[i]].q),el('p','m y',W(v)),el('p','m',Q[p[i]][v?'y':'n'])));
+ let foc;
+ if(n<5){foc=el('p','m q',Q[p[n]].q);L.append(foc);const d=el('div','yn');
+  [true,false].forEach(v=>{const b=el('button','',W(v));b.id=v?'ndiyo':'hapana';b.onclick=()=>{a.push(v);draw(1)};d.append(b)});A.append(d)}
+ else{const r=R[kundi()];foc=el('h2','',r.h);A.append(foc,el('p','',r.p));
+  const o=el('ol');r.s.forEach(x=>{const li=el('li');li.append(el('span','',x));o.append(li)});A.append(o);
+  const l=el('label','','Jina lako (sio lazima)');l.htmlFor='jina';const f=el('input');f.id='jina';f.autocomplete='given-name';f.maxLength=40;f.value=jina;
+  const g=el('a','go',a[4]?`Endelea na ${JINA} WhatsApp`:'Omba somo la kwanza WhatsApp');g.target='_blank';g.rel='noopener';g.href=link();
+  f.oninput=()=>{jina=f.value;g.href=link()};
+  A.append(l,f,g,el('p','n','WhatsApp itafunguka na majibu yako yameshaandikwa. Bonyeza kutuma tu.'));
+  if(NAMBA)A.append(el('p','n',`Haifunguki? Andika kwa +${NAMBA}`));
+  A.append(el('p','n',`Kitabu kinachokufaa: ${r.b}`))}
+ if(move)foc.scrollIntoView({block:n<5?'center':'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+$('back').onclick=()=>{a.pop();draw(1)};
+draw();
+}
+</script></body></html>
